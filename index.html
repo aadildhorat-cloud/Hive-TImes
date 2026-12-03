@@ -4146,16 +4146,14 @@ function renderGrid(grid, productsList) {
   
   if (!productGridListenerAttached) {
     grid.addEventListener('click', e => {
-    const card = e.target.closest('.product-card');
-    if (!card || e.target.closest('.btn-add-cart') || e.target.closest('.btn-visit-website') || e.target.closest('.share-btn')) return;
-    try {
-        const p = JSON.parse(card.dataset.product);
-        // ✅ Navigate to product.html instead of opening modal
-        window.location.href = `product.html?id=${encodeURIComponent(p.id)}`;
-    } catch(err) {
+      const card = e.target.closest('.product-card');
+      if (!card || e.target.closest('.btn-add-cart') || e.target.closest('.btn-visit-website') || e.target.closest('.share-btn')) return;
+      try {
+        openProductModal(JSON.parse(card.dataset.product));
+      } catch(err) {
         console.error(err);
-    }
-});
+      }
+    });
     productGridListenerAttached = true;
   }
   GuidedSearch.applyFilters();
