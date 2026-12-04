@@ -1,714 +1,788 @@
 <!DOCTYPE html>
-<html lang="en-ZA">
+<html lang="en-ZA" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Premium Baking Flour 10kg | Hive Times</title>
-<meta name="description" content="Premium quality baking flour from trusted local South African businesses. Order via WhatsApp on Hive Times.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Loading Product... | Hive Times</title>
+<meta name="description" content="View product details on Hive Times - South Africa's trusted local business directory.">
+<meta name="theme-color" content="#8B0000">
+<link rel="canonical" href="https://hivetimes.co.za/product.html">
+<link rel="icon" type="image/png" href="images-logo/hive-times-logo.png">
+<link rel="apple-touch-icon" href="images-logo/hive-times-logo.png">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{
-  --primary:#8B0000;--primary-dark:#6B0000;--primary-light:#A52A2A;
-  --secondary:#2c3e50;--light:#f8f9fa;--white:#fff;--gray:#6c757d;
-  --border:#e9ecef;--hive-accent:#2563eb;
-  --gold:#FFC107;--gold-dark:#FFB300;
-  --whatsapp-green:#25D366;--whatsapp-dark:#128C7E;
-  --shadow:0 4px 12px rgba(0,0,0,.08);
-  --shadow-hover:0 8px 25px rgba(0,0,0,.12);
-  --shadow-soft:0 2px 8px rgba(0,0,0,.04);
-  --radius:12px;--radius-sm:8px;
-  --transition:all .25s cubic-bezier(.4,0,.2,1);
-  --font:'Inter',system-ui,-apple-system,sans-serif;
+:root {
+    --primary: #8B0000; --primary-dark: #6B0000; --primary-light: #A52A2A;
+    --gold: #FFC107; --gold-dark: #FFB300;
+    --secondary: #2c3e50; --light: #f8f9fa; --white: #ffffff;
+    --gray: #6c757d; --border: #e9ecef; --text: #0f172a;
+    --whatsapp: #25D366; --whatsapp-dark: #128C7E;
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.1);
+    --shadow-lg: 0 8px 32px rgba(0,0,0,0.14);
+    --shadow-xl: 0 16px 48px rgba(0,0,0,0.2);
+    --radius: 12px; --radius-sm: 8px;
+    --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    --font: 'Inter', system-ui, -apple-system, sans-serif;
 }
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--font);line-height:1.6;color:var(--secondary);background:#FFF8F8;min-height:100vh;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{max-width:100%;display:block}
-a{text-decoration:none;color:inherit}
-button{font-family:inherit;cursor:pointer;border:none;background:none}
-.container{max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,24px)}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font-family: var(--font); line-height: 1.6; color: var(--secondary); background: #FFF8F8; min-height: 100vh; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; transition: var(--transition); }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; border-radius: 6px; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 24px); }
 
-/* ============ HEADER (compact) ============ */
-.pd-header{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);color:#fff;padding:14px 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.08)}
-.pd-header-inner{display:flex;align-items:center;gap:16px}
-.pd-back{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:#fff;transition:var(--transition);flex-shrink:0}
-.pd-back:hover{background:rgba(255,255,255,.25);transform:translateX(-3px)}
-.pd-logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.1rem}
-.pd-logo img{width:36px;height:36px;border-radius:8px}
-.pd-header-actions{margin-left:auto;display:flex;gap:10px}
-.pd-header-btn{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:#fff;transition:var(--transition);position:relative}
-.pd-header-btn:hover{background:rgba(255,255,255,.25);transform:translateY(-2px)}
-.pd-cart-count{position:absolute;top:-4px;right:-4px;background:var(--gold);color:var(--primary-dark);font-size:.7rem;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px;border:2px solid var(--primary)}
+/* ===== HEADER ===== */
+.site-header { background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%); color: var(--white); position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow-md); border-bottom: 1px solid rgba(255,255,255,0.08); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: clamp(12px, 3vw, 20px); padding: clamp(10px, 2.5vw, 14px) 0; }
+.header-logo { display: flex; align-items: center; gap: clamp(8px, 2vw, 12px); }
+.header-logo img { height: clamp(36px, 8vw, 46px); width: auto; border-radius: 8px; filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2)); }
+.header-logo-text { font-weight: 800; font-size: clamp(1rem, 3vw, 1.2rem); color: var(--white); letter-spacing: -0.02em; }
+.header-logo-text span { color: var(--gold); }
+.header-back { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; background: rgba(255,255,255,0.12); color: var(--white); border-radius: 50px; font-weight: 600; font-size: clamp(0.82rem, 2vw, 0.9rem); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); transition: var(--transition); }
+.header-back:hover { background: var(--gold); color: var(--primary-dark); border-color: var(--gold); transform: translateX(-3px); }
+.header-back i { font-size: 0.75rem; transition: transform 0.3s; }
+.header-back:hover i { transform: translateX(-3px); }
 
-/* ============ BREADCRUMBS ============ */
-.breadcrumbs{padding:16px 0;font-size:.85rem;color:var(--gray)}
-.breadcrumbs ol{display:flex;flex-wrap:wrap;gap:8px;list-style:none;align-items:center}
-.breadcrumbs li{display:flex;align-items:center;gap:8px}
-.breadcrumbs a{color:var(--gray);transition:var(--transition)}
-.breadcrumbs a:hover{color:var(--primary)}
-.breadcrumbs .current{color:var(--primary);font-weight:600}
-.breadcrumbs i{font-size:.7rem;opacity:.5}
+/* ===== BREADCRUMB ===== */
+.breadcrumb { padding: clamp(16px, 3vw, 24px) 0; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: clamp(0.82rem, 2vw, 0.88rem); color: var(--gray); }
+.breadcrumb a { color: var(--primary); font-weight: 500; }
+.breadcrumb a:hover { color: var(--primary-dark); text-decoration: underline; }
+.breadcrumb .sep { opacity: 0.5; }
+.breadcrumb .current { color: var(--secondary); font-weight: 600; }
 
-/* ============ MAIN GRID ============ */
-.pd-main{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;margin-bottom:60px}
-@media(max-width:968px){.pd-main{grid-template-columns:1fr;gap:24px}}
+/* ===== PRODUCT LAYOUT ===== */
+.product-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 48px); margin-bottom: clamp(40px, 8vw, 64px); }
+@media (max-width: 900px) { .product-layout { grid-template-columns: 1fr; gap: clamp(20px, 4vw, 28px); } }
 
-/* ============ GALLERY ============ */
-.gallery{position:sticky;top:100px;align-self:start}
-@media(max-width:968px){.gallery{position:static}}
-.gallery-main{position:relative;background:#fff;border-radius:16px;overflow:hidden;aspect-ratio:1/1;box-shadow:var(--shadow);cursor:zoom-in;margin-bottom:12px}
-.gallery-main img{width:100%;height:100%;object-fit:contain;transition:transform .5s cubic-bezier(.4,0,.2,1)}
-.gallery-main:hover img{transform:scale(1.8)}
-.gallery-badge{position:absolute;top:16px;left:16px;background:var(--primary);color:#fff;padding:6px 14px;border-radius:20px;font-size:.75rem;font-weight:700;z-index:2;box-shadow:var(--shadow)}
-.gallery-badge.gold{background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:var(--primary-dark)}
-.gallery-actions{position:absolute;top:16px;right:16px;display:flex;flex-direction:column;gap:8px;z-index:2}
-.gallery-action-btn{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;color:var(--secondary);transition:var(--transition);box-shadow:var(--shadow)}
-.gallery-action-btn:hover{background:var(--primary);color:#fff;transform:scale(1.1)}
-.gallery-action-btn.active{background:var(--primary);color:#fff}
-.gallery-nav{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:2}
-.gallery-dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5);transition:var(--transition);cursor:pointer}
-.gallery-dot.active{background:#fff;width:24px;border-radius:4px}
-.gallery-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;color:var(--primary);font-size:1rem;transition:var(--transition);box-shadow:var(--shadow);z-index:2;opacity:0}
-.gallery-main:hover .gallery-arrow{opacity:1}
-.gallery-arrow:hover{background:var(--primary);color:#fff;transform:translateY(-50%) scale(1.1)}
-.gallery-arrow.prev{left:16px}
-.gallery-arrow.next{right:16px}
-.thumbnails{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.thumbnail{aspect-ratio:1/1;background:#fff;border-radius:10px;overflow:hidden;cursor:pointer;border:2px solid transparent;transition:var(--transition);padding:4px}
-.thumbnail:hover{border-color:var(--primary-light);transform:translateY(-2px)}
-.thumbnail.active{border-color:var(--primary);box-shadow:0 0 0 3px rgba(139,0,0,.15)}
-.thumbnail img{width:100%;height:100%;object-fit:contain}
+/* ===== GALLERY (La Fleur style) ===== */
+.pdp-gallery { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px; animation: fadeInLeft 0.6s ease both; }
+.pdp-gallery.single { grid-template-columns: 1fr; }
+.pdp-gallery.single .gallery-thumbs { display: none; }
+@keyframes fadeInLeft { from { opacity: 0; transform: translateX(-20px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fadeInRight { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
 
-/* ============ PRODUCT INFO ============ */
-.info{display:flex;flex-direction:column;gap:16px}
-.info-shop{display:flex;align-items:center;gap:12px;padding:12px 16px;background:#fff;border-radius:12px;border:1px solid var(--border);transition:var(--transition)}
-.info-shop:hover{border-color:var(--primary);box-shadow:var(--shadow)}
-.info-shop-logo{width:44px;height:44px;border-radius:10px;background:var(--light);padding:4px;flex-shrink:0;border:1px solid var(--border)}
-.info-shop-name{font-weight:700;font-size:.95rem;color:var(--secondary)}
-.info-shop-meta{display:flex;align-items:center;gap:8px;font-size:.78rem;color:var(--gray);margin-top:2px}
-.info-shop-meta .verified{color:var(--whatsapp-green)}
-.info-shop-follow{margin-left:auto;padding:8px 16px;border-radius:20px;background:var(--light);color:var(--secondary);font-weight:600;font-size:.8rem;transition:var(--transition)}
-.info-shop-follow:hover{background:var(--primary);color:#fff}
-.info-shop-follow.following{background:var(--primary);color:#fff}
-.info-title{font-size:clamp(1.5rem,4vw,2rem);font-weight:800;color:var(--secondary);line-height:1.2;letter-spacing:-.02em}
-.info-rating{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.stars{color:var(--gold);font-size:.95rem;display:flex;gap:2px}
-.rating-text{font-size:.85rem;color:var(--gray)}
-.rating-text strong{color:var(--secondary)}
-.info-price-box{background:linear-gradient(135deg,#FFF8F8,#fff);border:1px solid rgba(139,0,0,.1);border-radius:14px;padding:20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.price-current{font-size:clamp(1.8rem,5vw,2.4rem);font-weight:900;color:var(--primary);letter-spacing:-.02em}
-.price-old{font-size:1.1rem;color:var(--gray);text-decoration:line-through}
-.price-save{background:var(--gold);color:var(--primary-dark);padding:4px 12px;border-radius:20px;font-size:.8rem;font-weight:700}
-.price-stock{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:.85rem;color:var(--whatsapp-green);font-weight:600}
-.price-stock .dot{width:8px;height:8px;background:var(--whatsapp-green);border-radius:50%;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.3)}}
-.info-short-desc{color:var(--gray);font-size:.95rem;line-height:1.7}
-.info-short-desc strong{color:var(--secondary)}
-.info-highlights{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-@media(max-width:480px){.info-highlights{grid-template-columns:1fr}}
-.highlight{display:flex;align-items:center;gap:10px;padding:12px;background:#fff;border-radius:10px;border:1px solid var(--border);font-size:.85rem}
-.highlight i{width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.85rem}
-.highlight strong{display:block;color:var(--secondary);font-size:.85rem}
-.highlight span{color:var(--gray);font-size:.75rem}
+.gallery-thumbs { display: flex; flex-direction: column; gap: 10px; }
+.thumb { position: relative; width: 104px; height: 104px; border-radius: 12px; overflow: hidden; border: 2px solid var(--border); background: var(--white); cursor: pointer; padding: 6px; transition: var(--transition); flex-shrink: 0; }
+.thumb img { width: 100%; height: 100%; object-fit: contain; }
+.thumb:hover { border-color: var(--primary-light); transform: translateX(4px); box-shadow: var(--shadow-sm); }
+.thumb.active { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(139, 0, 0, 0.15), var(--shadow-md); }
+.thumb.active::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(139, 0, 0, 0.06), transparent); pointer-events: none; }
 
-/* ============ VARIANTS ============ */
-.variant-group{display:flex;flex-direction:column;gap:8px}
-.variant-label{font-weight:600;font-size:.9rem;color:var(--secondary);display:flex;align-items:center;gap:6px}
-.variant-label span{color:var(--gray);font-weight:400;font-size:.85rem}
-.variant-options{display:flex;gap:8px;flex-wrap:wrap}
-.variant-chip{padding:10px 16px;border:2px solid var(--border);border-radius:10px;background:#fff;font-weight:600;font-size:.85rem;transition:var(--transition);color:var(--secondary)}
-.variant-chip:hover{border-color:var(--primary);transform:translateY(-2px)}
-.variant-chip.active{border-color:var(--primary);background:rgba(139,0,0,.05);color:var(--primary);box-shadow:0 0 0 3px rgba(139,0,0,.1)}
+.gallery-stage { position: relative; border-radius: 16px; overflow: hidden; background: radial-gradient(ellipse at 30% 20%, #fff 0%, #fafafa 60%, #FFF8F8 100%); aspect-ratio: 4 / 3; max-height: 560px; box-shadow: var(--shadow-lg); border: 1px solid var(--border); cursor: zoom-in; }
+.stage-slides { position: absolute; inset: clamp(16px, 3vw, 28px); }
+.stage-slides img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; opacity: 0; transform: scale(0.96); transition: opacity 0.5s ease, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); filter: drop-shadow(0 12px 24px rgba(0,0,0,0.1)); }
+.stage-slides img.is-active { opacity: 1; transform: scale(1); }
 
-/* ============ QUANTITY + BUY ============ */
-.buy-row{display:flex;gap:12px;align-items:stretch;flex-wrap:wrap}
-.qty-selector{display:flex;align-items:center;background:#fff;border:2px solid var(--border);border-radius:12px;overflow:hidden}
-.qty-btn{width:44px;height:48px;font-weight:700;font-size:1.1rem;color:var(--secondary);transition:var(--transition)}
-.qty-btn:hover{background:var(--primary);color:#fff}
-.qty-value{min-width:50px;text-align:center;font-weight:700;font-size:1rem;color:var(--secondary)}
-.buy-actions{flex:1;display:flex;gap:10px;min-width:280px}
-.btn-buy{flex:1;padding:14px 20px;border-radius:12px;font-weight:700;font-size:.95rem;display:flex;align-items:center;justify-content:center;gap:8px;transition:var(--transition);min-height:48px;position:relative;overflow:hidden}
-.btn-cart{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:0 4px 12px rgba(139,0,0,.25)}
-.btn-cart:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(139,0,0,.35)}
-.btn-whatsapp{background:linear-gradient(135deg,var(--whatsapp-green),var(--whatsapp-dark));color:#fff;box-shadow:0 4px 12px rgba(37,211,102,.25)}
-.btn-whatsapp:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(37,211,102,.35)}
-.btn-buy::after{content:'';position:absolute;top:50%;left:50%;width:0;height:0;border-radius:50%;background:rgba(255,255,255,.3);transform:translate(-50%,-50%);transition:width .6s,height .6s}
-.btn-buy:active::after{width:300px;height:300px}
+.pdp-badge { position: absolute; top: 14px; left: 14px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: var(--white); padding: 8px 16px; border-radius: 50px; font-weight: 700; font-size: 0.78rem; letter-spacing: 0.3px; box-shadow: 0 4px 12px rgba(139, 0, 0, 0.3); z-index: 5; }
+.stage-expand { position: absolute; top: 14px; right: 14px; z-index: 6; width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--border); background: rgba(255,255,255,0.95); backdrop-filter: blur(8px); color: var(--secondary); font-size: 0.95rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); box-shadow: var(--shadow-sm); }
+.stage-expand:hover { background: var(--primary); color: var(--white); border-color: var(--primary); transform: scale(1.08); }
+.gallery-counter { position: absolute; bottom: 14px; right: 14px; z-index: 5; background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(8px); color: var(--white); font-size: 0.72rem; font-weight: 700; letter-spacing: 1px; padding: 6px 12px; border-radius: 50px; }
+.gallery-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 6; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); color: var(--secondary); font-size: 0.85rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); box-shadow: var(--shadow-md); opacity: 0; }
+.gallery-stage:hover .gallery-arrow, .gallery-arrow:focus-visible { opacity: 1; }
+.gallery-arrow:hover { background: var(--primary); color: var(--white); border-color: var(--primary); transform: translateY(-50%) scale(1.1); }
+.gallery-arrow.prev { left: 12px; } .gallery-arrow.next { right: 12px; }
+@media (hover: none) { .gallery-arrow { opacity: 1; width: 36px; height: 36px; } }
 
-/* ============ TABS ============ */
-.tabs-section{margin:60px 0;background:#fff;border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
-.tabs-nav{display:flex;border-bottom:1px solid var(--border);overflow-x:auto;scrollbar-width:none}
-.tabs-nav::-webkit-scrollbar{display:none}
-.tab-btn{padding:16px 24px;font-weight:600;font-size:.9rem;color:var(--gray);white-space:nowrap;transition:var(--transition);position:relative;border-bottom:3px solid transparent}
-.tab-btn:hover{color:var(--primary);background:rgba(139,0,0,.03)}
-.tab-btn.active{color:var(--primary);border-bottom-color:var(--primary)}
-.tab-content{padding:32px;display:none;animation:fadeIn .4s ease}
-.tab-content.active{display:block}
-@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-.tab-content h3{font-size:1.3rem;font-weight:700;color:var(--secondary);margin-bottom:16px}
-.tab-content p{color:var(--gray);line-height:1.8;margin-bottom:12px}
-.specs-table{width:100%;border-collapse:collapse}
-.specs-table tr{border-bottom:1px solid var(--border)}
-.specs-table td{padding:14px 16px;font-size:.9rem}
-.specs-table td:first-child{font-weight:600;color:var(--secondary);width:40%;background:var(--light)}
-.specs-table td:last-child{color:var(--gray)}
+@media (max-width: 768px) {
+    .pdp-gallery { grid-template-columns: 1fr; }
+    .gallery-stage { order: 1; aspect-ratio: 1 / 1; }
+    .gallery-thumbs { order: 2; flex-direction: row; overflow-x: auto; padding: 4px; scrollbar-width: none; }
+    .gallery-thumbs::-webkit-scrollbar { display: none; }
+    .thumb { width: 72px; height: 72px; border-radius: 10px; }
+    .thumb:hover { transform: none; }
+}
 
-/* ============ REVIEWS ============ */
-.reviews-summary{display:grid;grid-template-columns:auto 1fr;gap:32px;padding:24px;background:var(--light);border-radius:12px;margin-bottom:24px}
-@media(max-width:600px){.reviews-summary{grid-template-columns:1fr;text-align:center}}
-.review-score{text-align:center}
-.review-score .big{font-size:3.5rem;font-weight:900;color:var(--primary);line-height:1}
-.review-score .stars{justify-content:center;margin:8px 0;font-size:1.1rem}
-.review-score .count{font-size:.85rem;color:var(--gray)}
-.review-bars{display:flex;flex-direction:column;gap:8px;justify-content:center}
-.review-bar{display:flex;align-items:center;gap:10px;font-size:.85rem}
-.review-bar .label{width:40px;color:var(--gray);font-weight:600}
-.review-bar .track{flex:1;height:8px;background:#e5e7eb;border-radius:4px;overflow:hidden}
-.review-bar .fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-dark));border-radius:4px;transition:width 1s ease}
-.review-bar .count{width:30px;text-align:right;color:var(--gray)}
-.review-item{padding:20px 0;border-bottom:1px solid var(--border)}
-.review-item:last-child{border-bottom:none}
-.review-header{display:flex;align-items:center;gap:12px;margin-bottom:10px}
-.review-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
-.review-author{flex:1}
-.review-author strong{display:block;color:var(--secondary);font-size:.95rem}
-.review-author span{font-size:.8rem;color:var(--gray)}
-.review-verified{color:var(--whatsapp-green);font-size:.75rem;font-weight:600;display:flex;align-items:center;gap:4px}
-.review-text{color:var(--gray);line-height:1.7;font-size:.9rem}
+/* ===== PRODUCT INFO ===== */
+.pdp-info { animation: fadeInRight 0.6s ease both; display: flex; flex-direction: column; }
+.pdp-business { display: flex; align-items: center; gap: 10px; padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid var(--border); }
+.pdp-business img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; background: var(--light); padding: 3px; border: 1px solid var(--border); }
+.pdp-business-name { font-weight: 700; font-size: clamp(0.88rem, 2.5vw, 0.95rem); color: var(--secondary); }
+.pdp-business-sub { font-size: 0.75rem; color: var(--gray); margin-top: 2px; }
 
-/* ============ LOCATION ============ */
-.location-section{margin:60px 0;display:grid;grid-template-columns:1fr 1fr;gap:24px}
-@media(max-width:768px){.location-section{grid-template-columns:1fr}}
-.location-card{background:#fff;border-radius:16px;padding:28px;box-shadow:var(--shadow)}
-.location-card h3{font-size:1.2rem;font-weight:700;color:var(--secondary);margin-bottom:20px;display:flex;align-items:center;gap:10px}
-.location-card h3 i{color:var(--primary)}
-.location-info{display:flex;flex-direction:column;gap:14px}
-.location-row{display:flex;align-items:flex-start;gap:12px;font-size:.9rem}
-.location-row i{width:36px;height:36px;border-radius:10px;background:rgba(139,0,0,.08);color:var(--primary);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.location-row strong{display:block;color:var(--secondary);font-size:.85rem;margin-bottom:2px}
-.location-row span{color:var(--gray);font-size:.85rem}
-.map-placeholder{aspect-ratio:4/3;background:linear-gradient(135deg,#e0e7ff,#c7d2fe);border-radius:12px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.map-placeholder::before{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(99,102,241,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(99,102,241,.1) 1px,transparent 1px);background-size:30px 30px}
-.map-pin{width:60px;height:60px;background:var(--primary);border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.5rem;box-shadow:0 8px 20px rgba(139,0,0,.4);animation:bounce 2s infinite;position:relative;z-index:2}
-@keyframes bounce{0%,100%{transform:rotate(-45deg) translateY(0)}50%{transform:rotate(-45deg) translateY(-10px)}}
+.pdp-title { font-size: clamp(1.6rem, 4.5vw, 2.2rem); font-weight: 800; color: var(--text); line-height: 1.2; margin-bottom: 12px; letter-spacing: -0.02em; }
+.pdp-rating { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.stars { color: var(--gold); font-size: 0.9rem; display: flex; gap: 2px; }
+.rating-text { font-size: 0.82rem; color: var(--gray); font-weight: 500; }
+.rating-text strong { color: var(--secondary); }
 
-/* ============ SIMILAR PRODUCTS ============ */
-.similar-section{margin:60px 0}
-.section-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;flex-wrap:wrap;gap:12px}
-.section-title{font-size:clamp(1.4rem,4vw,1.8rem);font-weight:800;color:var(--secondary);display:flex;align-items:center;gap:10px}
-.section-title i{color:var(--primary)}
-.section-link{color:var(--primary);font-weight:600;font-size:.9rem;display:flex;align-items:center;gap:6px;transition:var(--transition)}
-.section-link:hover{gap:10px}
-.similar-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
-.similar-card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transition:var(--transition);cursor:pointer;position:relative}
-.similar-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
-.similar-card-img{aspect-ratio:1/1;background:var(--light);padding:16px;overflow:hidden}
-.similar-card-img img{width:100%;height:100%;object-fit:contain;transition:transform .5s ease}
-.similar-card:hover .similar-card-img img{transform:scale(1.08)}
-.similar-card-body{padding:14px}
-.similar-card-shop{font-size:.75rem;color:var(--gray);margin-bottom:4px;display:flex;align-items:center;gap:4px}
-.similar-card-name{font-weight:600;font-size:.9rem;color:var(--secondary);margin-bottom:8px;line-height:1.3;display:-webkit-box;-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.3em}
-.similar-card-footer{display:flex;align-items:center;justify-content:space-between}
-.similar-card-price{font-weight:800;color:var(--primary);font-size:1rem}
-.similar-card-rating{font-size:.75rem;color:var(--gray);display:flex;align-items:center;gap:3px}
-.similar-card-rating i{color:var(--gold);font-size:.7rem}
+.pdp-price-wrap { display: flex; align-items: baseline; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.pdp-price { font-size: clamp(1.8rem, 5vw, 2.4rem); font-weight: 900; color: var(--primary); letter-spacing: -0.03em; }
+.pdp-price-note { font-size: 0.82rem; color: var(--gray); font-weight: 500; padding: 4px 10px; background: var(--light); border-radius: 6px; }
 
-/* ============ STICKY MOBILE BUY BAR ============ */
-.mobile-buy-bar{position:fixed;bottom:0;left:0;right:0;background:#fff;padding:12px 16px;box-shadow:0 -4px 20px rgba(0,0,0,.1);display:none;gap:10px;z-index:90;border-top:1px solid var(--border)}
-@media(max-width:768px){.mobile-buy-bar{display:flex}body{padding-bottom:80px}}
-.mobile-buy-info{flex:1;min-width:0}
-.mobile-buy-price{font-weight:800;color:var(--primary);font-size:1.1rem}
-.mobile-buy-stock{font-size:.75rem;color:var(--whatsapp-green);font-weight:600}
-.mobile-buy-btns{display:flex;gap:8px}
-.mobile-buy-btn{padding:12px 16px;border-radius:10px;font-weight:700;font-size:.85rem;display:flex;align-items:center;gap:6px}
+.pdp-desc { color: var(--gray); line-height: 1.7; font-size: clamp(0.92rem, 2.2vw, 1rem); margin-bottom: 20px; padding-left: 14px; border-left: 3px solid var(--primary); }
 
-/* ============ SCROLL REVEAL ============ */
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
-.reveal.visible{opacity:1;transform:translateY(0)}
+.pdp-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
+.pdp-meta span { background: var(--white); border: 1px solid var(--border); padding: 8px 14px; border-radius: 10px; font-size: 0.82rem; font-weight: 600; color: var(--secondary); display: inline-flex; align-items: center; gap: 6px; transition: var(--transition); box-shadow: var(--shadow-sm); }
+.pdp-meta span:hover { border-color: var(--primary); color: var(--primary); transform: translateY(-2px); }
+.pdp-meta i { color: var(--primary); font-size: 0.85rem; }
 
-/* ============ LIGHTBOX ============ */
-.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px}
-.lightbox.active{display:flex;animation:fadeIn .3s ease}
-.lightbox img{max-width:90%;max-height:90vh;object-fit:contain;border-radius:12px}
-.lightbox-close{position:absolute;top:20px;right:20px;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font-size:1.3rem;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
-.lightbox-close:hover{background:var(--primary);transform:rotate(90deg)}
+.qty-selector { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; background: var(--white); padding: 10px 14px; border-radius: 12px; width: fit-content; border: 2px solid var(--border); }
+.qty-label { font-size: 0.85rem; font-weight: 700; color: var(--secondary); }
+.qty-btn { width: 36px; height: 36px; border: 2px solid var(--primary); background: var(--white); color: var(--primary); border-radius: 8px; font-size: 1rem; font-weight: 700; cursor: pointer; transition: var(--transition); display: flex; align-items: center; justify-content: center; }
+.qty-btn:hover { background: var(--primary); color: var(--white); transform: scale(1.05); }
+.qty-value { font-size: 1.15rem; font-weight: 800; color: var(--secondary); min-width: 36px; text-align: center; }
 
-/* ============ TOAST ============ */
-.toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%) translateY(100px);background:var(--secondary);color:#fff;padding:14px 24px;border-radius:40px;box-shadow:var(--shadow-hover);font-weight:600;font-size:.9rem;z-index:9999;display:flex;align-items:center;gap:10px;opacity:0;transition:all .4s cubic-bezier(.34,1.56,.64,1)}
-.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-.toast.success{background:linear-gradient(135deg,#10b981,#059669)}
+.pdp-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+.btn { flex: 1; min-width: 160px; border: none; padding: 14px 20px; border-radius: 12px; font-size: 0.95rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 8px; transition: var(--transition); position: relative; overflow: hidden; min-height: 52px; }
+.btn-cart { background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: var(--white); box-shadow: 0 4px 15px rgba(139, 0, 0, 0.25); }
+.btn-cart:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(139, 0, 0, 0.35); }
+.btn-wa { background: linear-gradient(135deg, var(--whatsapp), var(--whatsapp-dark)); color: var(--white); box-shadow: 0 4px 15px rgba(37, 211, 102, 0.25); }
+.btn-wa:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(37, 211, 102, 0.35); }
+.btn-wishlist { background: var(--white); color: var(--secondary); border: 2px solid var(--border); flex: 0 0 auto; padding: 14px 18px; }
+.btn-wishlist:hover { border-color: var(--primary); color: var(--primary); }
+.btn-wishlist.active { background: var(--primary); color: var(--white); border-color: var(--primary); }
+
+.pdp-share { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-top: 16px; border-top: 1px solid var(--border); }
+.share-label { font-size: 0.85rem; font-weight: 600; color: var(--gray); }
+.share-btns { display: flex; gap: 8px; }
+.share-btn { width: 38px; height: 38px; border-radius: 50%; background: var(--white); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; color: var(--gray); font-size: 0.9rem; transition: var(--transition); cursor: pointer; }
+.share-btn:hover { background: var(--primary); color: var(--white); border-color: var(--primary); transform: translateY(-3px); }
+
+/* ===== BUSINESS CARD ===== */
+.business-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 18px; display: flex; align-items: center; gap: 14px; margin-top: 20px; transition: var(--transition); cursor: pointer; }
+.business-card:hover { border-color: var(--primary); box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.business-card img { width: 56px; height: 56px; border-radius: 12px; object-fit: cover; background: var(--light); padding: 4px; border: 1px solid var(--border); flex-shrink: 0; }
+.biz-info { flex: 1; min-width: 0; }
+.biz-name { font-weight: 700; font-size: 0.95rem; color: var(--secondary); margin-bottom: 4px; }
+.biz-sub { font-size: 0.78rem; color: var(--gray); }
+.biz-arrow { color: var(--gray); font-size: 0.9rem; transition: transform 0.2s; }
+.business-card:hover .biz-arrow { transform: translateX(4px); color: var(--primary); }
+
+/* ===== SIMILAR PRODUCTS ===== */
+.similar-section { margin-top: clamp(40px, 8vw, 64px); padding-top: clamp(32px, 6vw, 48px); border-top: 1px solid var(--border); }
+.similar-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
+.similar-eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: var(--primary); margin-bottom: 6px; }
+.similar-eyebrow::before { content: ''; width: 24px; height: 2px; background: var(--primary); }
+.similar-header h2 { font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 800; color: var(--text); letter-spacing: -0.02em; }
+.similar-header p { color: var(--gray); font-size: 0.9rem; margin-top: 4px; }
+.view-all { font-weight: 700; font-size: 0.88rem; color: var(--secondary); display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; border: 2px solid var(--border); border-radius: 50px; transition: var(--transition); background: var(--white); }
+.view-all:hover { border-color: var(--primary); color: var(--primary); transform: translateX(3px); }
+
+.similar-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+@media (max-width: 1024px) { .similar-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px) { .similar-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+
+.similar-card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow-sm); transition: var(--transition); position: relative; animation: fadeInUp 0.5s ease both; }
+.similar-card:nth-child(1){animation-delay:.05s} .similar-card:nth-child(2){animation-delay:.1s} .similar-card:nth-child(3){animation-delay:.15s} .similar-card:nth-child(4){animation-delay:.2s}
+.similar-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--primary-light); }
+.similar-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: radial-gradient(ellipse at 30% 20%, #fff 0%, #FFF8F8 100%); padding: 12px; }
+.similar-media img { width: 100%; height: 100%; object-fit: contain; transition: transform 0.5s ease; }
+.similar-card:hover .similar-media img { transform: scale(1.06); }
+.similar-cat-tag { position: absolute; bottom: 8px; left: 8px; background: rgba(15, 23, 42, 0.85); backdrop-filter: blur(6px); color: var(--white); font-size: 0.62rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 8px; border-radius: 6px; }
+.similar-badge-float { position: absolute; top: 8px; right: 8px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); color: var(--white); font-size: 0.62rem; font-weight: 700; padding: 4px 8px; border-radius: 6px; box-shadow: 0 2px 8px rgba(139, 0, 0, 0.3); }
+.similar-img-count { position: absolute; top: 8px; left: 8px; background: rgba(255,255,255,0.95); color: var(--secondary); font-size: 0.62rem; font-weight: 700; padding: 4px 8px; border-radius: 6px; display: inline-flex; align-items: center; gap: 4px; }
+.similar-body { padding: 12px 14px 14px; display: flex; flex-direction: column; flex: 1; }
+.similar-name { font-size: 0.92rem; font-weight: 700; line-height: 1.3; margin-bottom: 4px; color: var(--text); display: -webkit-box; -line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.similar-desc { font-size: 0.78rem; color: var(--gray); line-height: 1.4; display: -webkit-box; -line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 10px; flex: 1; }
+.similar-foot { display: flex; justify-content: space-between; align-items: center; padding-top: 10px; border-top: 1px solid var(--border); }
+.similar-price { font-weight: 800; color: var(--primary); font-size: 1.05rem; }
+.similar-cta { font-size: 0.75rem; font-weight: 700; color: var(--primary); display: inline-flex; align-items: center; gap: 4px; transition: gap 0.3s; }
+.similar-card:hover .similar-cta { gap: 6px; }
+
+/* ===== FOOTER ===== */
+.site-footer { background: linear-gradient(160deg, #8B1E1E 0%, #5C1212 100%); color: var(--white); padding: clamp(32px, 7vw, 40px) 0 clamp(20px, 5vw, 28px); margin-top: clamp(40px, 8vw, 64px); }
+.footer-inner { text-align: center; font-size: 0.85rem; opacity: 0.85; }
+.footer-inner a { color: var(--gold); font-weight: 600; }
+
+/* ===== LIGHTBOX ===== */
+.lightbox { position: fixed; inset: 0; z-index: 5000; background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(14px); display: flex; flex-direction: column; opacity: 0; visibility: hidden; transition: opacity 0.35s ease, visibility 0.35s; }
+.lightbox.open { opacity: 1; visibility: visible; }
+.lb-topbar { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; color: var(--white); flex-shrink: 0; }
+.lb-title { font-size: 1rem; font-weight: 700; }
+.lb-count { font-size: 0.78rem; opacity: 0.7; margin-top: 2px; letter-spacing: 1px; }
+.lb-close { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.08); color: var(--white); font-size: 1.1rem; cursor: pointer; transition: var(--transition); }
+.lb-close:hover { background: var(--primary); border-color: transparent; transform: rotate(90deg); }
+.lb-viewport { flex: 1; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; cursor: grab; touch-action: none; }
+.lb-viewport.dragging { cursor: grabbing; }
+.lb-viewport img { max-width: 92%; max-height: 92%; object-fit: contain; user-select: none; -webkit-user-drag: none; transform-origin: center center; transition: transform 0.18s ease-out; will-change: transform; }
+.lb-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.1); color: var(--white); font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); z-index: 3; }
+.lb-nav:hover { background: var(--primary); border-color: transparent; transform: translateY(-50%) scale(1.1); }
+.lb-nav.prev { left: 16px; } .lb-nav.next { right: 16px; }
+.lb-toolbar { display: flex; justify-content: center; align-items: center; gap: 8px; padding: 12px; flex-shrink: 0; }
+.lb-btn { min-width: 40px; height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: var(--white); font-size: 0.85rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px; transition: var(--transition); }
+.lb-btn:hover { background: var(--primary); border-color: transparent; transform: translateY(-2px); }
+.lb-zoom-label { font-variant-numeric: tabular-nums; min-width: 58px; }
+.lb-hint { text-align: center; color: rgba(255,255,255,0.5); font-size: 0.72rem; padding: 0 16px 12px; }
+
+/* ===== LOADING ===== */
+.loading-state { text-align: center; padding: 80px 20px; }
+.loading-spinner { width: 48px; height: 48px; margin: 0 auto 16px; border: 4px solid rgba(139, 0, 0, 0.15); border-top-color: var(--primary); border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.loading-state p { color: var(--gray); font-size: 0.95rem; }
+
+/* ===== TOAST ===== */
+.toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(100px); background: var(--secondary); color: var(--white); padding: 12px 20px; border-radius: 12px; box-shadow: var(--shadow-xl); opacity: 0; visibility: hidden; z-index: 3000; transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55); font-weight: 600; font-size: 0.9rem; display: flex; align-items: center; gap: 8px; }
+.toast.show { opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0); }
+.toast.success { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
 </style>
 </head>
 <body>
 
-<!-- HEADER -->
-<header class="pd-header">
-  <div class="container pd-header-inner">
-    <a href="index.html" class="pd-back" aria-label="Back"><i class="fas fa-arrow-left"></i></a>
-    <a href="index.html" class="pd-logo">
-      <img src="images-logo/hive-times-logo.png" alt="Hive Times">
-      <span>Hive Times</span>
-    </a>
-    <div class="pd-header-actions">
-      <button class="pd-header-btn" aria-label="Share" onclick="shareProduct()"><i class="fas fa-share-alt"></i></button>
-      <button class="pd-header-btn" id="wishlistBtn" aria-label="Wishlist"><i class="far fa-heart"></i></button>
-      <button class="pd-header-btn" aria-label="Cart" onclick="openCart()">
-        <i class="fas fa-shopping-cart"></i>
-        <span class="pd-cart-count" id="cartCount">0</span>
-      </button>
+<header class="site-header">
+    <div class="container header-inner">
+        <a href="index.html" class="header-logo">
+            <img src="images-logo/hive-times-logo.png" alt="Hive Times" width="46" height="46" loading="eager">
+            <div class="header-logo-text">Hive <span>Times</span></div>
+        </a>
+        <a href="index.html" class="header-back"><i class="fas fa-arrow-left"></i> Back to Shop</a>
     </div>
-  </div>
 </header>
 
-<!-- BREADCRUMBS -->
-<div class="container">
-  <nav class="breadcrumbs" aria-label="Breadcrumb">
-    <ol>
-      <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
-      <li><i class="fas fa-chevron-right"></i></li>
-      <li><a href="index.html?niche=baking">Baking</a></li>
-      <li><i class="fas fa-chevron-right"></i></li>
-      <li class="current">Premium Baking Flour 10kg</li>
-    </ol>
-  </nav>
-</div>
+<main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep">/</span>
+        <a href="index.html">Products</a><span class="sep">/</span>
+        <span class="current" id="breadcrumb-name">Loading…</span>
+    </nav>
 
-<!-- MAIN PRODUCT SECTION -->
-<div class="container">
-  <div class="pd-main">
-    
-    <!-- GALLERY -->
-    <div class="gallery reveal">
-      <div class="gallery-main" id="galleryMain" onclick="openLightbox()">
-        <span class="gallery-badge gold"><i class="fas fa-bolt"></i> Bestseller</span>
-        <div class="gallery-actions">
-          <button class="gallery-action-btn" onclick="event.stopPropagation();toggleWishlist(this)" aria-label="Wishlist"><i class="far fa-heart"></i></button>
-          <button class="gallery-action-btn" onclick="event.stopPropagation();shareProduct()" aria-label="Share"><i class="fas fa-share-alt"></i></button>
-        </div>
-        <img id="mainImage" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800" alt="Premium Baking Flour">
-        <button class="gallery-arrow prev" onclick="event.stopPropagation();changeImage(-1)"><i class="fas fa-chevron-left"></i></button>
-        <button class="gallery-arrow next" onclick="event.stopPropagation();changeImage(1)"><i class="fas fa-chevron-right"></i></button>
-        <div class="gallery-nav" id="galleryNav"></div>
-      </div>
-      <div class="thumbnails" id="thumbnails"></div>
+    <div id="pdp-content" class="product-layout">
+        <div class="loading-state"><div class="loading-spinner"></div><p>Loading product details…</p></div>
     </div>
 
-    <!-- INFO -->
-    <div class="info reveal">
-      <div class="info-shop">
-        <img src="images-logo/placeholder-logo.png" alt="Shop" class="info-shop-logo">
-        <div>
-          <div class="info-shop-name">Broadway Sweets & Bakes</div>
-          <div class="info-shop-meta">
-            <i class="fas fa-check-circle verified"></i>
-            <span>Verified Seller</span>
-            <span>•</span>
-            <span><i class="fas fa-star" style="color:var(--gold)"></i> 4.8 (127)</span>
-          </div>
+    <section class="similar-section" id="similarSection" style="display:none;">
+        <div class="similar-header">
+            <div>
+                <span class="similar-eyebrow">Recommended For You</span>
+                <h2>You Might Also Like</h2>
+                <p>More products from trusted local businesses</p>
+            </div>
+            <a href="index.html" class="view-all">View All Products <i class="fas fa-arrow-right"></i></a>
         </div>
-        <button class="info-shop-follow" onclick="toggleFollow(this)">+ Follow</button>
-      </div>
-
-      <h1 class="info-title">Premium Baking Flour 10kg — Stone-Ground, Unbleached</h1>
-
-      <div class="info-rating">
-        <div class="stars">
-          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
-        </div>
-        <span class="rating-text"><strong>4.8</strong> · 127 reviews · 2.3k sold</span>
-      </div>
-
-      <div class="info-price-box">
-        <div>
-          <div class="price-current">R 189.00</div>
-          <div style="display:flex;gap:8px;align-items:center;margin-top:4px">
-            <span class="price-old">R 249.00</span>
-            <span class="price-save">Save 24%</span>
-          </div>
-        </div>
-        <div class="price-stock">
-          <span class="dot"></span>
-          In Stock · Ready to ship
-        </div>
-      </div>
-
-      <p class="info-short-desc">
-        <strong>Stone-ground, unbleached premium baking flour</strong> — perfect for breads, pastries, and traditional South African baking. Sourced from local Gauteng farms, milled fresh weekly. <strong>Bulk wholesale pricing available.</strong>
-      </p>
-
-      <div class="info-highlights">
-        <div class="highlight"><i class="fas fa-truck"></i><div><strong>Free Delivery</strong><span>On orders over R500</span></div></div>
-        <div class="highlight"><i class="fas fa-shield-alt"></i><div><strong>Quality Guarantee</strong><span>100% satisfaction</span></div></div>
-        <div class="highlight"><i class="fab fa-whatsapp"></i><div><strong>Direct Order</strong><span>Chat with seller</span></div></div>
-        <div class="highlight"><i class="fas fa-leaf"></i><div><strong>Locally Sourced</strong><span>Gauteng farms</span></div></div>
-      </div>
-
-      <div class="variant-group">
-        <div class="variant-label">Size: <span id="selectedSize">10kg Bag</span></div>
-        <div class="variant-options">
-          <button class="variant-chip" onclick="selectVariant(this,'size')">2.5kg</button>
-          <button class="variant-chip" onclick="selectVariant(this,'size')">5kg</button>
-          <button class="variant-chip active" onclick="selectVariant(this,'size')">10kg</button>
-          <button class="variant-chip" onclick="selectVariant(this,'size')">25kg</button>
-        </div>
-      </div>
-
-      <div class="variant-group">
-        <div class="variant-label">Quantity</div>
-        <div class="buy-row">
-          <div class="qty-selector">
-            <button class="qty-btn" onclick="updateQty(-1)">−</button>
-            <span class="qty-value" id="qtyValue">1</span>
-            <button class="qty-btn" onclick="updateQty(1)">+</button>
-          </div>
-          <div class="buy-actions">
-            <button class="btn-buy btn-cart" onclick="addToCart()">
-              <i class="fas fa-cart-plus"></i> Add to Cart
-            </button>
-            <button class="btn-buy btn-whatsapp" onclick="orderWhatsApp()">
-              <i class="fab fa-whatsapp"></i> Order Now
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- TABS SECTION -->
-  <section class="tabs-section reveal">
-    <div class="tabs-nav">
-      <button class="tab-btn active" onclick="switchTab('desc',this)"><i class="fas fa-align-left"></i> Description</button>
-      <button class="tab-btn" onclick="switchTab('specs',this)"><i class="fas fa-list"></i> Specifications</button>
-      <button class="tab-btn" onclick="switchTab('reviews',this)"><i class="fas fa-star"></i> Reviews (127)</button>
-      <button class="tab-btn" onclick="switchTab('shipping',this)"><i class="fas fa-truck"></i> Shipping</button>
-    </div>
-
-    <div class="tab-content active" id="tab-desc">
-      <h3>About This Product</h3>
-      <p>Our premium stone-ground baking flour is milled from the finest locally-sourced wheat in Gauteng. Unlike commercial flours, our stone-milling process preserves the natural nutrients and flavour of the grain, giving your baked goods a richer taste and better texture.</p>
-      <p><strong>Perfect for:</strong> Traditional South African breads (scones, roosterkoek), artisan loaves, pastries, cakes, and all-purpose baking. Trusted by home bakers and professional bakeries across Johannesburg, Lenasia, and Azadville.</p>
-      <p><strong>Why choose our flour?</strong></p>
-      <ul style="margin-left:20px;color:var(--gray);line-height:2">
-        <li>✅ 100% unbleached — no chemical additives</li>
-        <li>✅ Stone-ground for superior flavour & nutrition</li>
-        <li>✅ Sourced from Gauteng farms — supports local</li>
-        <li>✅ Milled fresh weekly — maximum freshness</li>
-        <li>✅ Bulk wholesale pricing available for businesses</li>
-      </ul>
-    </div>
-
-    <div class="tab-content" id="tab-specs">
-      <h3>Product Specifications</h3>
-      <table class="specs-table">
-        <tr><td>Brand</td><td>Broadway Sweets & Bakes</td></tr>
-        <tr><td>Weight</td><td>10kg (also available in 2.5kg, 5kg, 25kg)</td></tr>
-        <tr><td>Type</td><td>All-Purpose, Unbleached, Stone-Ground</td></tr>
-        <tr><td>Origin</td><td>Gauteng, South Africa</td></tr>
-        <tr><td>Shelf Life</td><td>12 months from milling date</td></tr>
-        <tr><td>Storage</td><td>Cool, dry place. Reseal after opening.</td></tr>
-        <tr><td>Allergens</td><td>Contains wheat (gluten)</td></tr>
-        <tr><td>Certifications</td><td>SABS approved, Halaal certified</td></tr>
-      </table>
-    </div>
-
-    <div class="tab-content" id="tab-reviews">
-      <h3>Customer Reviews</h3>
-      <div class="reviews-summary">
-        <div class="review-score">
-          <div class="big">4.8</div>
-          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
-          <div class="count">127 reviews</div>
-        </div>
-        <div class="review-bars">
-          <div class="review-bar"><span class="label">5★</span><div class="track"><div class="fill" style="width:82%"></div></div><span class="count">104</span></div>
-          <div class="review-bar"><span class="label">4★</span><div class="track"><div class="fill" style="width:12%"></div></div><span class="count">15</span></div>
-          <div class="review-bar"><span class="label">3★</span><div class="track"><div class="fill" style="width:4%"></div></div><span class="count">5</span></div>
-          <div class="review-bar"><span class="label">2★</span><div class="track"><div class="fill" style="width:2%"></div></div><span class="count">2</span></div>
-          <div class="review-bar"><span class="label">1★</span><div class="track"><div class="fill" style="width:1%"></div></div><span class="count">1</span></div>
-        </div>
-      </div>
-
-      <div class="review-item">
-        <div class="review-header">
-          <div class="review-avatar">TM</div>
-          <div class="review-author">
-            <strong>Thabo M.</strong>
-            <span>Johannesburg · 2 days ago</span>
-          </div>
-          <span class="review-verified"><i class="fas fa-check-circle"></i> Verified</span>
-        </div>
-        <div class="stars" style="margin-bottom:8px"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-        <p class="review-text">Best flour I've used for my scones! The texture is amazing and you can really taste the difference. Will definitely order again. Delivery was quick too.</p>
-      </div>
-
-      <div class="review-item">
-        <div class="review-header">
-          <div class="review-avatar" style="background:linear-gradient(135deg,#FFC107,#FFB300);color:var(--primary-dark)">PN</div>
-          <div class="review-author">
-            <strong>Priya N.</strong>
-            <span>Lenasia · 1 week ago</span>
-          </div>
-          <span class="review-verified"><i class="fas fa-check-circle"></i> Verified</span>
-        </div>
-        <div class="stars" style="margin-bottom:8px"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-        <p class="review-text">Ordered the 25kg bag for my bakery. Excellent quality, consistent results every time. Broadway Sweets is my go-to supplier now. Highly recommend!</p>
-      </div>
-
-      <div class="review-item">
-        <div class="review-header">
-          <div class="review-avatar" style="background:linear-gradient(135deg,#25D366,#128C7E)">JV</div>
-          <div class="review-author">
-            <strong>Johan V.</strong>
-            <span>Pretoria · 2 weeks ago</span>
-          </div>
-          <span class="review-verified"><i class="fas fa-check-circle"></i> Verified</span>
-        </div>
-        <div class="stars" style="margin-bottom:8px"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
-        <p class="review-text">Great flour, makes wonderful bread. Only giving 4 stars because delivery took a bit longer than expected, but the product itself is top quality.</p>
-      </div>
-    </div>
-
-    <div class="tab-content" id="tab-shipping">
-      <h3>Shipping & Delivery</h3>
-      <div class="info-highlights" style="margin-top:16px">
-        <div class="highlight"><i class="fas fa-truck"></i><div><strong>Standard Delivery</strong><span>2-4 business days · R50</span></div></div>
-        <div class="highlight"><i class="fas fa-bolt"></i><div><strong>Express Delivery</strong><span>Same day (JHB) · R120</span></div></div>
-        <div class="highlight"><i class="fas fa-gift"></i><div><strong>Free Shipping</strong><span>On orders over R500</span></div></div>
-        <div class="highlight"><i class="fas fa-undo"></i><div><strong>Easy Returns</strong><span>7-day return policy</span></div></div>
-      </div>
-      <p style="margin-top:20px">We deliver across Gauteng, with nationwide courier options available. Track your order via WhatsApp once dispatched.</p>
-    </div>
-  </section>
-
-  <!-- LOCATION SECTION -->
-  <section class="location-section reveal">
-    <div class="location-card">
-      <h3><i class="fas fa-store"></i> Seller Location</h3>
-      <div class="location-info">
-        <div class="location-row">
-          <i class="fas fa-map-marker-alt"></i>
-          <div><strong>Address</strong><span>123 Commissioner Street, Johannesburg, Gauteng, 2001</span></div>
-        </div>
-        <div class="location-row">
-          <i class="fas fa-clock"></i>
-          <div><strong>Business Hours</strong><span>Mon - Sat: 8:00 AM - 6:00 PM<br>Sunday: Closed</span></div>
-        </div>
-        <div class="location-row">
-          <i class="fas fa-phone"></i>
-          <div><strong>Contact</strong><span>+27 64 922 0145 · WhatsApp available</span></div>
-        </div>
-        <div class="location-row">
-          <i class="fas fa-globe-africa"></i>
-          <div><strong>Delivery Areas</strong><span>Johannesburg, Lenasia, Azadville, Pretoria & nationwide</span></div>
-        </div>
-      </div>
-    </div>
-    <div class="location-card">
-      <h3><i class="fas fa-map"></i> Find Us on the Map</h3>
-      <div class="map-placeholder">
-        <div class="map-pin"><i class="fas fa-store" style="transform:rotate(45deg)"></i></div>
-      </div>
-      <button style="width:100%;margin-top:16px;padding:12px;background:var(--primary);color:#fff;border-radius:10px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px" onclick="window.open('https://maps.google.com','_blank')">
-        <i class="fas fa-directions"></i> Get Directions
-      </button>
-    </div>
-  </section>
-
-  <!-- SIMILAR PRODUCTS -->
-  <section class="similar-section reveal">
-    <div class="section-header">
-      <h2 class="section-title"><i class="fas fa-th"></i> Similar Products You'll Love</h2>
-      <a href="index.html?niche=baking" class="section-link">View All <i class="fas fa-arrow-right"></i></a>
-    </div>
-    <div class="similar-grid" id="similarGrid"></div>
-  </section>
-</div>
-
-<!-- STICKY MOBILE BUY BAR -->
-<div class="mobile-buy-bar">
-  <div class="mobile-buy-info">
-    <div class="mobile-buy-price">R 189.00</div>
-    <div class="mobile-buy-stock"><i class="fas fa-check-circle"></i> In Stock</div>
-  </div>
-  <div class="mobile-buy-btns">
-    <button class="mobile-buy-btn btn-cart" onclick="addToCart()" style="background:var(--primary);color:#fff"><i class="fas fa-cart-plus"></i></button>
-    <button class="mobile-buy-btn btn-whatsapp" onclick="orderWhatsApp()" style="background:var(--whatsapp-green);color:#fff"><i class="fab fa-whatsapp"></i> Buy</button>
-  </div>
-</div>
+        <div id="similar-products-grid" class="similar-grid"></div>
+    </section>
+</main>
 
 <!-- LIGHTBOX -->
-<div class="lightbox" id="lightbox" onclick="closeLightbox()">
-  <button class="lightbox-close"><i class="fas fa-times"></i></button>
-  <img id="lightboxImg" src="" alt="">
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Product image viewer" aria-hidden="true">
+    <div class="lb-topbar">
+        <div><div class="lb-title" id="lbTitle">Product</div><div class="lb-count" id="lbCount">1 / 1</div></div>
+        <button class="lb-close" id="lbClose" aria-label="Close viewer"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="lb-viewport" id="lbViewport">
+        <button class="lb-nav prev" id="lbPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+        <img id="lbImg" src="" alt="" draggable="false">
+        <button class="lb-nav next" id="lbNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div class="lb-toolbar">
+        <button class="lb-btn" id="lbZoomOut" aria-label="Zoom out"><i class="fas fa-minus"></i></button>
+        <button class="lb-btn lb-zoom-label" id="lbZoomLabel">100%</button>
+        <button class="lb-btn" id="lbZoomIn" aria-label="Zoom in"><i class="fas fa-plus"></i></button>
+        <button class="lb-btn" id="lbReset"><i class="fas fa-expand"></i> Fit</button>
+    </div>
+    <div class="lb-hint">Scroll or pinch to zoom · Drag to pan · ← → to change image · Esc to close</div>
 </div>
 
-<!-- TOAST -->
-<div class="toast" id="toast"></div>
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>&copy; <span id="footerYear"></span> <a href="https://hivetimes.co.za">Hive Times</a> — South Africa's Trusted Local Marketplace 🐝</p>
+    </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-// ============ PRODUCT DATA ============
-const product = {
-  id:'flour-10kg',
-  name:'Premium Baking Flour 10kg',
-  price:189,
-  oldPrice:249,
-  images:[
-    'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800',
-    'https://images.unsplash.com/photo-1568254183919-78a4f43a2881?w=800',
-    'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800',
-    'https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=800',
-    'https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=800'
-  ],
-  shop:'Broadway Sweets & Bakes',
-  whatsapp:'27649220145'
-};
+(function () {
+    'use strict';
+    const $ = (s, r) => (r || document).querySelector(s);
+    const FALLBACK = 'images-logo/placeholder-product.png';
+    const HIVE_LOGO = 'images-logo/hive-times-logo.png';
 
-let currentImageIndex = 0;
-let quantity = 1;
+    let galleryImages = [], slide = 0, currentProduct = null, currentQty = 1;
 
-// ============ GALLERY ============
-function initGallery(){
-  const main = document.getElementById('mainImage');
-  const thumbs = document.getElementById('thumbnails');
-  const nav = document.getElementById('galleryNav');
-  main.src = product.images[0];
-  thumbs.innerHTML = product.images.map((img,i)=>`
-    <div class="thumbnail ${i===0?'active':''}" onclick="setImage(${i})">
-      <img src="${img}" alt="View ${i+1}">
-    </div>
-  `).join('');
-  nav.innerHTML = product.images.map((_,i)=>`
-    <div class="gallery-dot ${i===0?'active':''}" onclick="setImage(${i})"></div>
-  `).join('');
-}
-function setImage(i){
-  currentImageIndex = i;
-  document.getElementById('mainImage').src = product.images[i];
-  document.querySelectorAll('.thumbnail').forEach((t,idx)=>t.classList.toggle('active',idx===i));
-  document.querySelectorAll('.gallery-dot').forEach((d,idx)=>d.classList.toggle('active',idx===i));
-}
-function changeImage(dir){
-  let next = currentImageIndex + dir;
-  if(next<0) next = product.images.length-1;
-  if(next>=product.images.length) next = 0;
-  setImage(next);
-}
-function openLightbox(){
-  document.getElementById('lightboxImg').src = product.images[currentImageIndex];
-  document.getElementById('lightbox').classList.add('active');
-}
-function closeLightbox(){
-  document.getElementById('lightbox').classList.remove('active');
-}
+    // Build image list from product (main image + images array)
+    function buildImageList(p) {
+        const raw = [p.image].concat(p.images || p.popupImages || []);
+        const seen = new Set(), out = [];
+        raw.forEach(src => {
+            if (!src) return;
+            const key = String(src).trim();
+            if (!key || seen.has(key)) return;
+            seen.add(key); out.push(key);
+        });
+        return out.length ? out : [FALLBACK];
+    }
 
-// ============ VARIANTS ============
-function selectVariant(el,type){
-  el.parentElement.querySelectorAll('.variant-chip').forEach(c=>c.classList.remove('active'));
-  el.classList.add('active');
-  if(type==='size') document.getElementById('selectedSize').textContent = el.textContent;
-}
-function updateQty(d){
-  quantity = Math.max(1, quantity + d);
-  document.getElementById('qtyValue').textContent = quantity;
-}
+    function formatCat(slug) {
+        if (!slug) return 'Product';
+        return slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+    }
 
-// ============ TABS ============
-function switchTab(id,btn){
-  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
-  document.querySelectorAll('.tab-content').forEach(c=>c.classList.remove('active'));
-  btn.classList.add('active');
-  document.getElementById('tab-'+id).classList.add('active');
-}
+    function showToast(msg, type = 'success') {
+        const t = $('#toast');
+        t.textContent = msg;
+        t.className = 'toast show ' + type;
+        setTimeout(() => t.className = 'toast', 2500);
+    }
 
-// ============ CART ============
-function addToCart(){
-  showToast('✓ Added to cart!','success');
-  const count = parseInt(document.getElementById('cartCount').textContent||'0')+quantity;
-  document.getElementById('cartCount').textContent = count;
-  document.getElementById('cartCount').style.animation = 'pulse .5s';
-  setTimeout(()=>document.getElementById('cartCount').style.animation='',500);
-}
-function orderWhatsApp(){
-  const msg = `*New Order from Hive Times*%0A%0A• ${product.name} × ${quantity} — R${(product.price*quantity).toFixed(2)}%0A• Shop: ${product.shop}%0A%0A*Total: R${(product.price*quantity).toFixed(2)}*%0APlease confirm availability.`;
-  window.open(`https://wa.me/${product.whatsapp}?text=${msg}`,'_blank');
-}
-function shareProduct(){
-  const url = window.location.href;
-  const text = `Check out ${product.name} on Hive Times! 🐝 R${product.price}`;
-  if(navigator.share){navigator.share({title:product.name,text,url}).catch(()=>{})}
-  else{navigator.clipboard.writeText(`${text}\n${url}`);showToast('📋 Link copied!','success')}
-}
-function toggleWishlist(btn){
-  btn.classList.toggle('active');
-  const icon = btn.querySelector('i');
-  icon.classList.toggle('far');icon.classList.toggle('fas');
-  showToast(icon.classList.contains('fas')?'❤️ Added to wishlist':'Removed from wishlist','success');
-}
-function toggleFollow(btn){
-  btn.classList.toggle('following');
-  btn.textContent = btn.classList.contains('following')?'✓ Following':'+ Follow';
-}
+    // Render gallery
+    function renderGallery(p) {
+        galleryImages = buildImageList(p);
+        slide = 0;
+        const multi = galleryImages.length > 1;
 
-// ============ SIMILAR PRODUCTS ============
-const similarProducts = [
-  {name:'Cake Flour 5kg',shop:'Dough Co.',price:95,rating:4.7,img:'https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400'},
-  {name:'Maize Meal 10kg',shop:'An Wholesalers',price:120,rating:4.9,img:'https://images.unsplash.com/photo-1568254183919-78a4f43a2881?w=400'},
-  {name:'Sugar 12.5kg',shop:'StashSell',price:165,rating:4.6,img:'https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=400'},
-  {name:'Baking Powder 1kg',shop:'Broadway Sweets',price:45,rating:4.8,img:'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400'},
-  {name:'Vanilla Extract 500ml',shop:'Dainty Delicacies',price:89,rating:4.9,img:'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400'},
-  {name:'Cocoa Powder 1kg',shop:'Aureria Candy',price:135,rating:4.7,img:'https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=400'}
-];
-function renderSimilar(){
-  document.getElementById('similarGrid').innerHTML = similarProducts.map(p=>`
-    <div class="similar-card">
-      <div class="similar-card-img"><img src="${p.img}" alt="${p.name}" loading="lazy"></div>
-      <div class="similar-card-body">
-        <div class="similar-card-shop"><i class="fas fa-store"></i> ${p.shop}</div>
-        <div class="similar-card-name">${p.name}</div>
-        <div class="similar-card-footer">
-          <span class="similar-card-price">R${p.price}</span>
-          <span class="similar-card-rating"><i class="fas fa-star"></i> ${p.rating}</span>
-        </div>
-      </div>
-    </div>
-  `).join('');
-}
+        const slidesHTML = galleryImages.map((src, i) => `
+            <img src="${src}" alt="${p.name} — image ${i + 1}"
+                 class="${i === 0 ? 'is-active' : ''}" ${i === 0 ? '' : 'loading="lazy"'} decoding="async"
+                 onerror="this.onerror=null;this.src='${FALLBACK}';">
+        `).join('');
 
-// ============ TOAST ============
-function showToast(msg,type=''){
-  const t = document.getElementById('toast');
-  t.textContent = msg;
-  t.className = 'toast show '+type;
-  setTimeout(()=>t.classList.remove('show'),2500);
-}
+        const thumbsHTML = multi ? galleryImages.map((src, i) => `
+            <button class="thumb ${i === 0 ? 'active' : ''}" data-slide="${i}" aria-label="View image ${i + 1}">
+                <img src="${src}" alt="" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK}';">
+            </button>
+        `).join('') : '';
 
-// ============ SCROLL REVEAL ============
-const observer = new IntersectionObserver(entries=>{
-  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
-},{threshold:.1});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+        return `
+        <div class="pdp-gallery ${multi ? '' : 'single'}">
+            <div class="gallery-thumbs" id="galleryThumbs">${thumbsHTML}</div>
+            <div class="gallery-stage" id="galleryStage">
+                <div class="stage-slides" id="stageSlides">${slidesHTML}</div>
+                ${p.badge ? `<span class="pdp-badge">${p.badge}</span>` : ''}
+                <button class="stage-expand" id="galExpand" aria-label="Open full screen"><i class="fas fa-expand"></i></button>
+                ${multi ? `<div class="gallery-counter" id="galCounter">1 / ${galleryImages.length}</div>
+                    <button class="gallery-arrow prev" id="galPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+                    <button class="gallery-arrow next" id="galNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>` : ''}
+            </div>
+        </div>`;
+    }
 
-// ============ INIT ============
-document.addEventListener('DOMContentLoaded',()=>{
-  initGallery();
-  renderSimilar();
-  // Keyboard nav for gallery
-  document.addEventListener('keydown',e=>{
-    if(e.key==='Escape') closeLightbox();
-    if(e.key==='ArrowLeft') changeImage(-1);
-    if(e.key==='ArrowRight') changeImage(1);
-  });
-  // Touch swipe for mobile gallery
-  let touchStart = 0;
-  const gm = document.getElementById('galleryMain');
-  gm.addEventListener('touchstart',e=>touchStart=e.touches[0].clientX);
-  gm.addEventListener('touchend',e=>{
-    const diff = touchStart - e.changedTouches[0].clientX;
-    if(Math.abs(diff)>50) changeImage(diff>0?1:-1);
-  });
-});
-function openCart(){showToast('🛒 Opening cart...','success')}
+    function goToSlide(n) {
+        if (!galleryImages.length) return;
+        slide = (n + galleryImages.length) % galleryImages.length;
+        const stage = $('#stageSlides'); if (!stage) return;
+        stage.querySelectorAll('img').forEach((img, i) => img.classList.toggle('is-active', i === slide));
+        const t = $('#galleryThumbs');
+        if (t) t.querySelectorAll('.thumb').forEach((b, i) => {
+            b.classList.toggle('active', i === slide);
+            if (i === slide) b.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        });
+        const c = $('#galCounter');
+        if (c) c.textContent = `${slide + 1} / ${galleryImages.length}`;
+    }
+
+    // Lightbox
+    const LB = { scale: 1, x: 0, y: 0, pointers: new Map(), pinchStart: 0, dragging: false, lastX: 0, lastY: 0 };
+    const MIN_S = 1, MAX_S = 5;
+    function applyLB(animate) {
+        const img = $('#lbImg');
+        img.style.transition = animate ? 'transform 0.25s cubic-bezier(0.16, 1, 0.3, 1)' : 'none';
+        img.style.transform = `translate(${LB.x}px, ${LB.y}px) scale(${LB.scale})`;
+        $('#lbZoomLabel').textContent = Math.round(LB.scale * 100) + '%';
+        $('#lbViewport').classList.toggle('dragging', LB.scale > 1);
+    }
+    function lbSetZoom(s, animate) {
+        LB.scale = Math.min(MAX_S, Math.max(MIN_S, s));
+        if (LB.scale === 1) { LB.x = 0; LB.y = 0; }
+        applyLB(animate !== false);
+    }
+    function openLB() {
+        const lb = $('#lightbox');
+        $('#lbTitle').textContent = currentProduct ? currentProduct.name : '';
+        $('#lbImg').src = galleryImages[slide];
+        LB.scale = 1; LB.x = 0; LB.y = 0; applyLB(false);
+        lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        $('#lbCount').textContent = `${slide + 1} / ${galleryImages.length}`;
+        $('#lbClose').focus();
+    }
+    function closeLB() {
+        const lb = $('#lightbox');
+        lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    }
+    function lbNav(dir) {
+        goToSlide(slide + dir);
+        $('#lbImg').src = galleryImages[slide];
+        LB.scale = 1; LB.x = 0; LB.y = 0; applyLB(true);
+        $('#lbCount').textContent = `${slide + 1} / ${galleryImages.length}`;
+    }
+    function initLightbox() {
+        const vp = $('#lbViewport');
+        $('#galExpand').addEventListener('click', e => { e.stopPropagation(); openLB(); });
+        $('#lightbox').addEventListener('click', e => { if (e.target === $('#lightbox') || e.target === vp) closeLB(); });
+        $('#lbClose').addEventListener('click', closeLB);
+        $('#lbPrev').addEventListener('click', () => lbNav(-1));
+        $('#lbNext').addEventListener('click', () => lbNav(1));
+        $('#lbZoomIn').addEventListener('click', () => lbSetZoom(LB.scale + 0.5));
+        $('#lbZoomOut').addEventListener('click', () => lbSetZoom(LB.scale - 0.5));
+        $('#lbReset').addEventListener('click', () => lbSetZoom(1));
+        vp.addEventListener('dblclick', () => lbSetZoom(LB.scale > 1 ? 1 : 2.5, true));
+        vp.addEventListener('wheel', e => { e.preventDefault(); lbSetZoom(LB.scale + (e.deltaY < 0 ? 0.25 : -0.25), false); }, { passive: false });
+        vp.addEventListener('pointerdown', e => {
+            if (e.target.closest('.lb-nav')) return;
+            vp.setPointerCapture(e.pointerId);
+            LB.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+            if (LB.pointers.size === 2) {
+                const [a, b] = [...LB.pointers.values()];
+                LB.pinchStart = Math.hypot(a.x - b.x, a.y - b.y);
+                LB.pinchScaleStart = LB.scale;
+            } else if (LB.pointers.size === 1) {
+                LB.dragging = true; LB.lastX = e.clientX; LB.lastY = e.clientY; LB.startX = e.clientX; LB.startY = e.clientY;
+            }
+        });
+        vp.addEventListener('pointermove', e => {
+            if (!LB.pointers.has(e.pointerId)) return;
+            LB.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+            if (LB.pointers.size === 2) {
+                const [a, b] = [...LB.pointers.values()];
+                const dist = Math.hypot(a.x - b.x, a.y - b.y);
+                if (LB.pinchStart) lbSetZoom(LB.pinchScaleStart * (dist / LB.pinchStart), false);
+                return;
+            }
+            if (!LB.dragging) return;
+            if (LB.scale > 1) {
+                LB.x += e.clientX - LB.lastX; LB.y += e.clientY - LB.lastY;
+                LB.lastX = e.clientX; LB.lastY = e.clientY; applyLB(false);
+            }
+        });
+        const endPtr = e => {
+            if (LB.pointers.size === 1 && LB.dragging && LB.scale === 1) {
+                const dx = e.clientX - LB.startX;
+                if (Math.abs(dx) > 60 && galleryImages.length > 1) lbNav(dx < 0 ? 1 : -1);
+            }
+            LB.pointers.delete(e.pointerId); LB.dragging = false; LB.pinchStart = 0;
+        };
+        vp.addEventListener('pointerup', endPtr);
+        vp.addEventListener('pointercancel', endPtr);
+    }
+
+    function initStage() {
+        const stage = $('#galleryStage'); if (!stage) return;
+        const p = $('#galPrev'), n = $('#galNext');
+        if (p) p.addEventListener('click', e => { e.stopPropagation(); goToSlide(slide - 1); });
+        if (n) n.addEventListener('click', e => { e.stopPropagation(); goToSlide(slide + 1); });
+        const t = $('#galleryThumbs');
+        if (t) t.addEventListener('click', e => { const b = e.target.closest('.thumb'); if (b) goToSlide(+b.dataset.slide); });
+        stage.addEventListener('click', e => {
+            if (e.target.closest('.gallery-arrow') || e.target.closest('.stage-expand')) return;
+            openLB();
+        });
+        let sx = 0, sy = 0, tracking = false;
+        stage.addEventListener('touchstart', e => { tracking = true; sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+        stage.addEventListener('touchend', e => {
+            if (!tracking) return; tracking = false;
+            if (galleryImages.length < 2) return;
+            const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+            if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) goToSlide(slide + (dx < 0 ? 1 : -1));
+        }, { passive: true });
+    }
+
+    document.addEventListener('keydown', e => {
+        if ($('#lightbox').classList.contains('open')) {
+            if (e.key === 'Escape') closeLB();
+            if (e.key === 'ArrowRight') lbNav(1);
+            if (e.key === 'ArrowLeft') lbNav(-1);
+            if (e.key === '+' || e.key === '=') lbSetZoom(LB.scale + .5);
+            if (e.key === '-') lbSetZoom(LB.scale - .5);
+            if (e.key === '0') lbSetZoom(1);
+        } else if (galleryImages.length > 1) {
+            if (e.key === 'ArrowRight') goToSlide(slide + 1);
+            if (e.key === 'ArrowLeft') goToSlide(slide - 1);
+        }
+    });
+
+    // Similar products renderer
+    function renderSimilarCard(p) {
+        const price = p.price > 0 ? `R${parseFloat(p.price).toFixed(2)}` : 'POA';
+        const imgCount = buildImageList(p).length;
+        const niche = (p.nicheSlug || p.niche || p.category || 'all').toString().trim().toLowerCase();
+        const loc = (p.locationSlug || p.location || 'all').toString().trim().toLowerCase();
+        const pd = JSON.stringify(p).replace(/"/g, '&quot;');
+        return `
+        <article class="similar-card" data-product="${pd}" data-niche="${niche}" data-location="${loc}">
+            <div class="similar-media">
+                <img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${FALLBACK}';">
+                ${p.badge ? `<span class="similar-badge-float">${p.badge}</span>` : ''}
+                ${imgCount > 1 ? `<span class="similar-img-count"><i class="fas fa-images"></i>${imgCount}</span>` : ''}
+                <span class="similar-cat-tag">${formatCat(p.nicheSlug || p.niche || p.category)}</span>
+            </div>
+            <div class="similar-body">
+                <h3 class="similar-name">${p.name}</h3>
+                <p class="similar-desc">${p.description || ''}</p>
+                <div class="similar-foot">
+                    <span class="similar-price">${price}</span>
+                    <span class="similar-cta">View <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+        </article>`;
+    }
+
+    // Add to cart (uses Hive Times Cart if available)
+    function addToCart() {
+        if (!currentProduct) return;
+        const cleanPrice = parseFloat(currentProduct.price) || 0;
+        const cartData = {
+            id: currentProduct.id,
+            name: currentProduct.name,
+            price: cleanPrice,
+            quantity: currentQty,
+            image: currentProduct.image,
+            business: currentProduct.businessName || 'Hive Times',
+            businessLogo: currentProduct.businessLogo || HIVE_LOGO,
+            whatsappNumber: currentProduct.whatsappNumber || ''
+        };
+        if (typeof Cart !== 'undefined' && Cart.add) {
+            Cart.add(cartData);
+            showToast(`${currentProduct.name} added to cart!`, 'success');
+        } else {
+            // Fallback: store in localStorage
+            try {
+                const cart = JSON.parse(localStorage.getItem('hive_cart_fallback') || '[]');
+                const existing = cart.find(i => i.id === cartData.id);
+                if (existing) existing.quantity += currentQty;
+                else cart.push(cartData);
+                localStorage.setItem('hive_cart_fallback', JSON.stringify(cart));
+                showToast(`${currentProduct.name} added to cart!`, 'success');
+            } catch(e) { showToast('Added!', 'success'); }
+        }
+    }
+
+    function toggleWishlist(btn) {
+        btn.classList.toggle('active');
+        const icon = btn.querySelector('i');
+        if (btn.classList.contains('active')) {
+            icon.className = 'fas fa-heart';
+            showToast('Added to wishlist ❤️');
+        } else {
+            icon.className = 'far fa-heart';
+            showToast('Removed from wishlist');
+        }
+    }
+
+    function shareProduct(platform) {
+        const url = window.location.href;
+        const text = `Check out ${currentProduct.name} on Hive Times!`;
+        const urls = {
+            whatsapp: `https://wa.me/?text=${encodeURIComponent(text + ' ' + url)}`,
+            facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`,
+            twitter: `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`
+        };
+        if (platform === 'copy') {
+            navigator.clipboard.writeText(url).then(() => {
+                showToast('Link copied! 📋');
+            });
+        } else if (urls[platform]) {
+            window.open(urls[platform], '_blank', 'width=620,height=440');
+        }
+    }
+
+    // Main render
+    function renderPage() {
+        const id = new URLSearchParams(window.location.search).get('id');
+        if (!id) { window.location.href = 'index.html'; return; }
+
+        // Try to find product from Hive Times data
+        let product = null;
+        const config = window.HIVE_BUSINESSES_CONFIG || [];
+        config.forEach(biz => {
+            const data = window[biz.dataVariable];
+            if (data && Array.isArray(data)) {
+                const found = data.find(p => p.id === id);
+                if (found && !product) {
+                    product = {
+                        ...found,
+                        businessName: found.businessName || biz.name,
+                        businessLogo: found.businessLogo || biz.logo,
+                        whatsappNumber: found.whatsappNumber || biz.whatsapp,
+                        niche: found.niche || biz.niche,
+                        location: found.location || biz.location,
+                        nicheSlug: (found.nicheSlug || found.niche || biz.niche).toString().toLowerCase().replace(/\s+/g, '-'),
+                        locationSlug: (found.locationSlug || found.location || biz.location).toString().toLowerCase().replace(/\s+/g, '-'),
+                        website: biz.website
+                    };
+                }
+            }
+        });
+
+        // Fallback: try global WADEES_BRAAI_PRODUCTS
+        if (!product && window.WADEES_BRAAI_PRODUCTS) {
+            const found = window.WADEES_BRAAI_PRODUCTS.find(p => p.id === id);
+            if (found) product = found;
+        }
+
+        if (!product) {
+            $('#pdp-content').innerHTML = `
+                <div style="grid-column:1/-1;text-align:center;padding:80px 20px;">
+                    <i class="fas fa-circle-exclamation" style="font-size:3rem;color:var(--primary);margin-bottom:16px;"></i>
+                    <h2 style="font-size:1.8rem;font-weight:800;margin-bottom:8px;color:var(--text);">Product Not Found</h2>
+                    <p style="color:var(--gray);margin-bottom:24px;">This product may have been removed or is unavailable.</p>
+                    <a href="index.html" class="btn btn-cart" style="display:inline-flex;width:auto;text-decoration:none;">Back to Shop</a>
+                </div>`;
+            return;
+        }
+
+        currentProduct = product;
+        document.title = `${product.name} | Hive Times`;
+        $('#breadcrumb-name').textContent = product.name;
+
+        const cleanPrice = parseFloat(product.price) || 0;
+        const priceDisplay = cleanPrice > 0 ? `R${cleanPrice.toFixed(2)}` : 'Price on Application';
+        const whatsappNumber = product.whatsappNumber || '27649220145';
+        const whatsappMsg = `Hi ${product.businessName || 'Hive Times'}! I'm interested in: ${product.name} (${priceDisplay}). I'd like to order ${currentQty} pieces. Please confirm availability.`;
+        const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMsg)}`;
+
+        $('#pdp-content').innerHTML = `
+            ${renderGallery(product)}
+            <div class="pdp-info">
+                <div class="pdp-business">
+                    <img src="${product.businessLogo || HIVE_LOGO}" alt="${product.businessName || 'Business'}" onerror="this.src='${HIVE_LOGO}'">
+                    <div>
+                        <div class="pdp-business-name">${product.businessName || 'Hive Times Business'}</div>
+                        <div class="pdp-business-sub"><i class="fas fa-map-marker-alt"></i> ${formatCat(product.locationSlug || product.location)} · <i class="fas fa-tag"></i> ${formatCat(product.nicheSlug || product.niche || product.category)}</div>
+                    </div>
+                </div>
+                <h1 class="pdp-title">${product.name}</h1>
+                <div class="pdp-rating">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i></div>
+                    <span class="rating-text"><strong>4.8</strong> (127 reviews)</span>
+                </div>
+                <div class="pdp-price-wrap">
+                    <div class="pdp-price">${priceDisplay}</div>
+                    ${cleanPrice > 0 ? '<span class="pdp-price-note">Incl. VAT</span>' : ''}
+                </div>
+                <p class="pdp-desc">${product.description || 'No description available.'}</p>
+                <div class="pdp-meta">
+                    <span><i class="fas fa-location-dot"></i> ${formatCat(product.locationSlug || product.location)}</span>
+                    <span><i class="fas fa-tag"></i> ${formatCat(product.nicheSlug || product.niche || product.category)}</span>
+                    <span><i class="fas fa-images"></i> ${galleryImages.length} photo${galleryImages.length > 1 ? 's' : ''}</span>
+                    <span><i class="fas fa-truck"></i> Local Delivery</span>
+                </div>
+                <div class="qty-selector">
+                    <span class="qty-label">Quantity:</span>
+                    <button class="qty-btn" onclick="window.__qty(-1)" aria-label="Decrease"><i class="fas fa-minus"></i></button>
+                    <span class="qty-value" id="qtyValue">1</span>
+                    <button class="qty-btn" onclick="window.__qty(1)" aria-label="Increase"><i class="fas fa-plus"></i></button>
+                </div>
+                <div class="pdp-actions">
+                    <button class="btn btn-cart" id="addCartBtn"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+                    <a href="${whatsappLink}" target="_blank" rel="noopener" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Order via WhatsApp</a>
+                    <button class="btn btn-wishlist" id="wishBtn" onclick="window.__toggleWishlist(this)"><i class="far fa-heart"></i></button>
+                </div>
+                <div class="pdp-share">
+                    <span class="share-label">Share:</span>
+                    <div class="share-btns">
+                        <button class="share-btn" onclick="window.__share('whatsapp')" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp"></i></button>
+                        <button class="share-btn" onclick="window.__share('facebook')" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></button>
+                        <button class="share-btn" onclick="window.__share('twitter')" aria-label="Share on X"><i class="fab fa-twitter"></i></button>
+                        <button class="share-btn" onclick="window.__share('copy')" aria-label="Copy link"><i class="fas fa-link"></i></button>
+                    </div>
+                </div>
+                ${product.businessName ? `
+                <a href="${product.website || 'index.html'}" class="business-card" target="_blank" rel="noopener">
+                    <img src="${product.businessLogo || HIVE_LOGO}" alt="${product.businessName}" onerror="this.src='${HIVE_LOGO}'">
+                    <div class="biz-info">
+                        <div class="biz-name">${product.businessName}</div>
+                        <div class="biz-sub">Visit business page <i class="fas fa-external-link-alt" style="font-size:0.7rem;"></i></div>
+                    </div>
+                    <i class="fas fa-chevron-right biz-arrow"></i>
+                </a>` : ''}
+            </div>`;
+
+        initStage();
+        initLightbox();
+
+        $('#addCartBtn').addEventListener('click', addToCart);
+
+        // Similar products
+        let similar = [];
+        if (window.HIVE_BUSINESSES_CONFIG) {
+            const allProducts = [];
+            window.HIVE_BUSINESSES_CONFIG.forEach(biz => {
+                const data = window[biz.dataVariable];
+                if (data && Array.isArray(data)) {
+                    data.forEach(p => {
+                        if (p.id !== product.id) {
+                            allProducts.push({
+                                ...p,
+                                businessName: p.businessName || biz.name,
+                                businessLogo: p.businessLogo || biz.logo,
+                                nicheSlug: (p.nicheSlug || p.niche || biz.niche).toString().toLowerCase().replace(/\s+/g, '-'),
+                                locationSlug: (p.locationSlug || p.location || biz.location).toString().toLowerCase().replace(/\s+/g, '-')
+                            });
+                        }
+                    });
+                }
+            });
+            similar = allProducts.filter(p => p.nicheSlug === product.nicheSlug).slice(0, 4);
+            if (similar.length < 4) {
+                const extra = allProducts.filter(p => !similar.includes(p)).slice(0, 4 - similar.length);
+                similar = similar.concat(extra);
+            }
+        }
+        similar = similar.slice(0, 4);
+        if (similar.length) {
+            $('#similarSection').style.display = 'block';
+            $('#similar-products-grid').innerHTML = similar.map(renderSimilarCard).join('');
+            // Click handler for similar cards
+            $('#similar-products-grid').addEventListener('click', e => {
+                const card = e.target.closest('.similar-card');
+                if (!card) return;
+                try {
+                    const p = JSON.parse(card.dataset.product);
+                    window.location.href = `product.html?id=${p.id}`;
+                } catch(err) {}
+            });
+        }
+
+        // SEO Schema
+        const schema = {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": product.name,
+            "description": product.description || '',
+            "image": product.image,
+            "brand": { "@type": "Brand", "name": product.businessName || 'Hive Times' },
+            "offers": {
+                "@type": "Offer",
+                "priceCurrency": "ZAR",
+                "price": cleanPrice > 0 ? cleanPrice.toFixed(2) : "0",
+                "availability": cleanPrice > 0 ? "https://schema.org/InStock" : "https://schema.org/PreOrder",
+                "seller": { "@type": "Organization", "name": product.businessName || 'Hive Times' }
+            }
+        };
+        const script = document.createElement('script');
+        script.type = 'application/ld+json';
+        script.text = JSON.stringify(schema);
+        document.head.appendChild(script);
+    }
+
+    window.__qty = d => {
+        currentQty = Math.max(1, currentQty + d);
+        const el = $('#qtyValue'); if (!el) return;
+        el.textContent = currentQty; el.style.transform = 'scale(1.2)';
+        setTimeout(() => el.style.transform = 'scale(1)', 200);
+    };
+    window.__toggleWishlist = toggleWishlist;
+    window.__share = shareProduct;
+
+    $('#footerYear').textContent = new Date().getFullYear();
+
+    // Try rendering immediately if data is available
+    if (window.HIVE_BUSINESSES_CONFIG || window.WADEES_BRAAI_PRODUCTS) {
+        renderPage();
+    } else {
+        // Wait for data to load
+        const check = setInterval(() => {
+            if (window.HIVE_BUSINESSES_CONFIG || window.WADEES_BRAAI_PRODUCTS) {
+                clearInterval(check);
+                renderPage();
+            }
+        }, 200);
+        setTimeout(() => clearInterval(check), 10000);
+    }
+})();
 </script>
+<script src="/js/businesses-config.js" defer></script>
+<script src="/js/dynamic-business-loader.js" defer></script>
 </body>
 </html>
